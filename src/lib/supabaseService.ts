@@ -1,5 +1,5 @@
 import { supabase } from './supabaseClient';
-import { Order, Supplier, OrderItem, ReceptionLog, ReceptionEntry, OrderStatus } from '../types';
+import type { Order, Supplier, OrderItem, ReceptionLog, ReceptionEntry, OrderStatus } from '../types';
 
 // ============ SUPPLIERS ============
 
